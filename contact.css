@@ -1,0 +1,54 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #0f0f0f;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo span {
+  color: #00f0ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+  font-family: "Orbitron", sans-serif; 
+}
+
+.nav-links a:hover {
+  color: #00f0ff;
+}
+
+
+
+.socials {
+  display: flex;
+  gap: 15px;
+  text-align: center;
+}
+
+.socials a {
+  color: #00f0ff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #00f0ff;
+}

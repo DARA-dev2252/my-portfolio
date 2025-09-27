@@ -1,0 +1,141 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #0f0f0f;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo span {
+  color: #00f0ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+  font-family: "Orbitron", sans-serif;
+}
+
+.nav-links a:hover {
+  color: #00f0ff;
+}
+.about {
+  padding: 80px;
+  background: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  display: flex;
+  gap: 50px;
+  max-width: 1000px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-img img {
+  width: 250px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px #00f0ff;
+}
+
+.about-text {
+  flex: 2;
+font-family: "Orbitron", sans-serif;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-family: "Orbitron", sans-serif;
+}
+
+.about-text h2 span {
+  color: #00f0ff;
+}
+
+.about-text p {
+  font-size: 16px;
+  color: #bbb;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.about-text .btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: #00f0ff;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.about-text .btn:hover {
+  box-shadow: 0 0 20px #00f0ff;
+}
+
+
+
+
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+.card {
+  background: white;
+  width: 250px;
+  height: 500px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+ 
+
+   width: 150px;
+  height: 150px;
+  object-fit: cover; 
+  border-radius: 50%;
+  border: 3px solid #009688;
+}
+.card p{
+    font-family: "Orbitron", sans-serif;
+}
+.card h3{
+    font-family: "Orbitron", sans-serif;
+}
